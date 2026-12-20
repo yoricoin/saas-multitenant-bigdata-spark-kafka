@@ -1,0 +1,37 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Spark / Hadoop / Generated Data Lake
+lake/
+spark-warehouse/
+metastore_db/
+derby.log
+orders_history.jsonl
+data/orders_history.jsonl
+
+# Rapports, Présentations & Sujet PDF (exclus du dépôt, conservés en local)
+RAPPORT_*.pdf
+RAPPORT_*.md
+RAPPORT_*.tex
+*.pptx
+Projet_SaaS_MultiTenant_GraphX_GraphFrames_Sans_Professeur.pdf
+results/rapport_*.html
+results/html_renders/
+results/_*.html
+results/*.png
+
+# Dossiers temporaires / anciens prototypes / dossiers décompressés
+Jalon1_A_Envoyer/
+jalon1taha/
+ordermesh_akajjaj_souleimani/
+platform/
+captures/
+captures_platform/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

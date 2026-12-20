@@ -1,0 +1,66 @@
+{
+  "total_events": 50000,
+  "delivered_count": 25006,
+  "ca_panier_by_city": [
+    {
+      "city": "Fès",
+      "ca_total_mad": 1481047.18,
+      "nb_commandes": 5308,
+      "panier_moyen_mad": 279.02
+    },
+    {
+      "city": "Marrakech",
+      "ca_total_mad": 1377909.4,
+      "nb_commandes": 4964,
+      "panier_moyen_mad": 277.58
+    },
+    {
+      "city": "Rabat",
+      "ca_total_mad": 1214752.16,
+      "nb_commandes": 4372,
+      "panier_moyen_mad": 277.85
+    },
+    {
+      "city": "Tanger",
+      "ca_total_mad": 1059959.36,
+      "nb_commandes": 3785,
+      "panier_moyen_mad": 280.04
+    },
+    {
+      "city": "Agadir",
+      "ca_total_mad": 957618.99,
+      "nb_commandes": 3479,
+      "panier_moyen_mad": 275.26
+    },
+    {
+      "city": "Casablanca",
+      "ca_total_mad": 862813.33,
+      "nb_commandes": 3098,
+      "panier_moyen_mad": 278.51
+    }
+  ],
+  "top5_restaurants": [
+    {
+      "restaurant_id": "R-145",
+      "delivered_orders": 159
+    },
+    {
+      "restaurant_id": "R-180",
+      "delivered_orders": 153
+    },
+    {
+      "restaurant_id": "R-064",
+      "delivered_orders": 151
+    },
+    {
+      "restaurant_id": "R-094",
+      "delivered_orders": 147
+    },
+    {
+      "restaurant_id": "R-113",
+      "delivered_orders": 147
+    }
+  ],
+  "lineage": "(2) PythonRDD[13] at collect at C:\\Users\\tahaa\\OneDrive\\Documentos\\9rayya3.0\\SaaS Multi-Tenant\\scripts\\part2_rdd_batch.py:88 []\n |  MapPartitionsRDD[12] at mapPartitions at PythonRDD.scala:160 []\n |  ShuffledRDD[11] at partitionBy at NativeMethodAccessorImpl.java:0 []\n +-(2) PairwiseRDD[10] at reduceByKey at C:\\Users\\tahaa\\OneDrive\\Documentos\\9rayya3.0\\SaaS Multi-Tenant\\scripts\\part2_rdd_batch.py:85 []\n    |  PythonRDD[9] at reduceByKey at C:\\Users\\tahaa\\OneDrive\\Documentos\\9rayya3.0\\SaaS Multi-Tenant\\scripts\\part2_rdd_batch.py:85 []\n    |  lake\\bronze\\history\\orders_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []\n    |  lake\\bronze\\history\\orders_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []",
+  "execution_time_seconds": 19.097
+}

@@ -1,0 +1,200 @@
+{"restaurant_id": "R-001", "name": "Dar Sultan #1", "city": "Agadir", "category": "tacos", "latitude": 30.409802, "longitude": -9.620243}
+{"restaurant_id": "R-002", "name": "Délices Sultan #2", "city": "Agadir", "category": "tacos", "latitude": 30.459174, "longitude": -9.631145}
+{"restaurant_id": "R-003", "name": "Dar Medina #3", "city": "Tanger", "category": "pizza", "latitude": 35.736991, "longitude": -5.833572}
+{"restaurant_id": "R-004", "name": "Palais Oasis #4", "city": "Casablanca", "category": "marocain", "latitude": 33.589206, "longitude": -7.596238}
+{"restaurant_id": "R-005", "name": "Kiosque Menara #5", "city": "Tanger", "category": "burger", "latitude": 35.72002, "longitude": -5.809534}
+{"restaurant_id": "R-006", "name": "La Table Bacha #6", "city": "Agadir", "category": "dessert", "latitude": 30.400238, "longitude": -9.561523}
+{"restaurant_id": "R-007", "name": "Le Comptoir Anfa #7", "city": "Marrakech", "category": "tacos", "latitude": 31.597237, "longitude": -7.9533}
+{"restaurant_id": "R-008", "name": "Kiosque Atlas #8", "city": "Fès", "category": "burger", "latitude": 34.036479, "longitude": -5.004902}
+{"restaurant_id": "R-009", "name": "Royal Bacha #9", "city": "Tanger", "category": "tacos", "latitude": 35.785852, "longitude": -5.824518}
+{"restaurant_id": "R-010", "name": "Palais Medina #10", "city": "Marrakech", "category": "marocain", "latitude": 31.593166, "longitude": -8.002868}
+{"restaurant_id": "R-011", "name": "Corner Gourmet #11", "city": "Marrakech", "category": "tacos", "latitude": 31.658819, "longitude": -7.99069}
+{"restaurant_id": "R-012", "name": "Maison Zitoune #12", "city": "Tanger", "category": "salade", "latitude": 35.747922, "longitude": -5.820386}
+{"restaurant_id": "R-013", "name": "Express Oasis #13", "city": "Agadir", "category": "tacos", "latitude": 30.401491, "longitude": -9.57977}
+{"restaurant_id": "R-014", "name": "Saveurs Bacha #14", "city": "Rabat", "category": "asiatique", "latitude": 34.060062, "longitude": -6.8304}
+{"restaurant_id": "R-015", "name": "Délices Zitoune #15", "city": "Fès", "category": "marocain", "latitude": 34.045528, "longitude": -4.98572}
+{"restaurant_id": "R-016", "name": "Kiosque Zitoune #16", "city": "Rabat", "category": "pizza", "latitude": 34.012993, "longitude": -6.876305}
+{"restaurant_id": "R-017", "name": "Chez Oasis #17", "city": "Fès", "category": "salade", "latitude": 34.018039, "longitude": -4.977025}
+{"restaurant_id": "R-018", "name": "Maison Bacha #18", "city": "Agadir", "category": "asiatique", "latitude": 30.39897, "longitude": -9.578501}
+{"restaurant_id": "R-019", "name": "Palais Marina #19", "city": "Fès", "category": "burger", "latitude": 34.012375, "longitude": -5.001117}
+{"restaurant_id": "R-020", "name": "Maison Kasbah #20", "city": "Marrakech", "category": "marocain", "latitude": 31.628981, "longitude": -7.960637}
+{"restaurant_id": "R-021", "name": "Délices Océan #21", "city": "Casablanca", "category": "sushi", "latitude": 33.596466, "longitude": -7.596027}
+{"restaurant_id": "R-022", "name": "Saveurs Marina #22", "city": "Casablanca", "category": "dessert", "latitude": 33.61279, "longitude": -7.587471}
+{"restaurant_id": "R-023", "name": "Délices Sultan #23", "city": "Fès", "category": "pizza", "latitude": 33.987264, "longitude": -4.977017}
+{"restaurant_id": "R-024", "name": "Le Comptoir Bacha #24", "city": "Marrakech", "category": "salade", "latitude": 31.624281, "longitude": -7.984802}
+{"restaurant_id": "R-025", "name": "Royal Détroit #25", "city": "Agadir", "category": "burger", "latitude": 30.402092, "longitude": -9.56509}
+{"restaurant_id": "R-026", "name": "Corner Oasis #26", "city": "Agadir", "category": "burger", "latitude": 30.428413, "longitude": -9.622187}
+{"restaurant_id": "R-027", "name": "Royal Détroit #27", "city": "Marrakech", "category": "sushi", "latitude": 31.663295, "longitude": -7.947621}
+{"restaurant_id": "R-028", "name": "Bistro Atlas #28", "city": "Fès", "category": "salade", "latitude": 33.987049, "longitude": -5.018762}
+{"restaurant_id": "R-029", "name": "Dar Gourmet #29", "city": "Marrakech", "category": "marocain", "latitude": 31.659741, "longitude": -7.945344}
+{"restaurant_id": "R-030", "name": "Corner Medina #30", "city": "Casablanca", "category": "asiatique", "latitude": 33.611339, "longitude": -7.587184}
+{"restaurant_id": "R-031", "name": "Délices Majorelle #31", "city": "Rabat", "category": "sushi", "latitude": 34.056648, "longitude": -6.86839}
+{"restaurant_id": "R-032", "name": "Chez Corniche #32", "city": "Fès", "category": "dessert", "latitude": 34.021244, "longitude": -4.989406}
+{"restaurant_id": "R-033", "name": "Saveurs Oasis #33", "city": "Rabat", "category": "burger", "latitude": 34.03289, "longitude": -6.846552}
+{"restaurant_id": "R-034", "name": "Le Comptoir Gourmet #34", "city": "Fès", "category": "asiatique", "latitude": 33.996076, "longitude": -5.020753}
+{"restaurant_id": "R-035", "name": "Express Gourmet #35", "city": "Fès", "category": "marocain", "latitude": 33.978675, "longitude": -4.991173}
+{"restaurant_id": "R-036", "name": "Le Comptoir Corniche #36", "city": "Casablanca", "category": "marocain", "latitude": 33.535613, "longitude": -7.603366}
+{"restaurant_id": "R-037", "name": "O' Oasis #37", "city": "Fès", "category": "marocain", "latitude": 34.016933, "longitude": -5.004661}
+{"restaurant_id": "R-038", "name": "Chez Détroit #38", "city": "Agadir", "category": "asiatique", "latitude": 30.425638, "longitude": -9.605535}
+{"restaurant_id": "R-039", "name": "Délices Anfa #39", "city": "Casablanca", "category": "tacos", "latitude": 33.561444, "longitude": -7.596912}
+{"restaurant_id": "R-040", "name": "Délices Oasis #40", "city": "Agadir", "category": "pizza", "latitude": 30.466533, "longitude": -9.630227}
+{"restaurant_id": "R-041", "name": "Kiosque Menara #41", "city": "Tanger", "category": "salade", "latitude": 35.728242, "longitude": -5.858673}
+{"restaurant_id": "R-042", "name": "Maison Anfa #42", "city": "Fès", "category": "asiatique", "latitude": 33.992779, "longitude": -5.01079}
+{"restaurant_id": "R-043", "name": "Kiosque Menara #43", "city": "Casablanca", "category": "asiatique", "latitude": 33.601577, "longitude": -7.621967}
+{"restaurant_id": "R-044", "name": "Le Comptoir Corniche #44", "city": "Agadir", "category": "pizza", "latitude": 30.448085, "longitude": -9.61919}
+{"restaurant_id": "R-045", "name": "Bistro Gourmet #45", "city": "Tanger", "category": "asiatique", "latitude": 35.788672, "longitude": -5.801805}
+{"restaurant_id": "R-046", "name": "Dar Anfa #46", "city": "Rabat", "category": "dessert", "latitude": 34.002116, "longitude": -6.818874}
+{"restaurant_id": "R-047", "name": "Saveurs Sultan #47", "city": "Tanger", "category": "burger", "latitude": 35.796085, "longitude": -5.794366}
+{"restaurant_id": "R-048", "name": "Maison Gourmet #48", "city": "Fès", "category": "asiatique", "latitude": 34.001837, "longitude": -4.970303}
+{"restaurant_id": "R-049", "name": "Palais Zitoune #49", "city": "Fès", "category": "pizza", "latitude": 33.982673, "longitude": -5.001066}
+{"restaurant_id": "R-050", "name": "Dar Kasbah #50", "city": "Fès", "category": "sushi", "latitude": 33.984509, "longitude": -5.032934}
+{"restaurant_id": "R-051", "name": "Délices Menara #51", "city": "Fès", "category": "tacos", "latitude": 33.996916, "longitude": -5.038209}
+{"restaurant_id": "R-052", "name": "Express Marina #52", "city": "Fès", "category": "marocain", "latitude": 33.981279, "longitude": -5.041241}
+{"restaurant_id": "R-053", "name": "Atelier Bacha #53", "city": "Agadir", "category": "salade", "latitude": 30.404141, "longitude": -9.580805}
+{"restaurant_id": "R-054", "name": "Saveurs Océan #54", "city": "Rabat", "category": "burger", "latitude": 34.034635, "longitude": -6.8576}
+{"restaurant_id": "R-055", "name": "Dar Majorelle #55", "city": "Marrakech", "category": "tacos", "latitude": 31.639193, "longitude": -7.976061}
+{"restaurant_id": "R-056", "name": "Royal Gourmet #56", "city": "Casablanca", "category": "tacos", "latitude": 33.573571, "longitude": -7.619203}
+{"restaurant_id": "R-057", "name": "Atelier Gourmet #57", "city": "Marrakech", "category": "tacos", "latitude": 31.619062, "longitude": -8.00848}
+{"restaurant_id": "R-058", "name": "Express Détroit #58", "city": "Fès", "category": "burger", "latitude": 34.030418, "longitude": -5.047174}
+{"restaurant_id": "R-059", "name": "Atelier Oasis #59", "city": "Fès", "category": "burger", "latitude": 33.986387, "longitude": -4.97755}
+{"restaurant_id": "R-060", "name": "Atelier Medina #60", "city": "Marrakech", "category": "tacos", "latitude": 31.648893, "longitude": -8.008664}
+{"restaurant_id": "R-061", "name": "Palais Zitoune #61", "city": "Marrakech", "category": "marocain", "latitude": 31.605788, "longitude": -7.970361}
+{"restaurant_id": "R-062", "name": "O' Corniche #62", "city": "Marrakech", "category": "asiatique", "latitude": 31.662153, "longitude": -8.017036}
+{"restaurant_id": "R-063", "name": "Corner Bacha #63", "city": "Agadir", "category": "dessert", "latitude": 30.391327, "longitude": -9.611415}
+{"restaurant_id": "R-064", "name": "Maison Sultan #64", "city": "Rabat", "category": "burger", "latitude": 34.016247, "longitude": -6.825147}
+{"restaurant_id": "R-065", "name": "Le Comptoir Medina #65", "city": "Fès", "category": "pizza", "latitude": 34.053704, "longitude": -4.992518}
+{"restaurant_id": "R-066", "name": "Corner Zitoune #66", "city": "Rabat", "category": "pizza", "latitude": 34.027501, "longitude": -6.869752}
+{"restaurant_id": "R-067", "name": "O' Zitoune #67", "city": "Rabat", "category": "pizza", "latitude": 34.052819, "longitude": -6.81791}
+{"restaurant_id": "R-068", "name": "Chez Oasis #68", "city": "Casablanca", "category": "salade", "latitude": 33.553062, "longitude": -7.621577}
+{"restaurant_id": "R-069", "name": "Express Sultan #69", "city": "Fès", "category": "dessert", "latitude": 33.990464, "longitude": -4.97341}
+{"restaurant_id": "R-070", "name": "Atelier Anfa #70", "city": "Rabat", "category": "sushi", "latitude": 33.982883, "longitude": -6.822675}
+{"restaurant_id": "R-071", "name": "Kiosque Oasis #71", "city": "Marrakech", "category": "dessert", "latitude": 31.658625, "longitude": -7.95624}
+{"restaurant_id": "R-072", "name": "Kiosque Sultan #72", "city": "Marrakech", "category": "sushi", "latitude": 31.598148, "longitude": -7.951327}
+{"restaurant_id": "R-073", "name": "Chez Menara #73", "city": "Tanger", "category": "marocain", "latitude": 35.792976, "longitude": -5.846027}
+{"restaurant_id": "R-074", "name": "Dar Oasis #74", "city": "Rabat", "category": "marocain", "latitude": 33.99635, "longitude": -6.855339}
+{"restaurant_id": "R-075", "name": "La Table Oasis #75", "city": "Casablanca", "category": "burger", "latitude": 33.573852, "longitude": -7.575439}
+{"restaurant_id": "R-076", "name": "Dar Medina #76", "city": "Fès", "category": "salade", "latitude": 34.048263, "longitude": -5.026903}
+{"restaurant_id": "R-077", "name": "Dar Medina #77", "city": "Fès", "category": "burger", "latitude": 34.025826, "longitude": -5.020145}
+{"restaurant_id": "R-078", "name": "Express Kasbah #78", "city": "Marrakech", "category": "dessert", "latitude": 31.598752, "longitude": -7.94914}
+{"restaurant_id": "R-079", "name": "Dar Sultan #79", "city": "Rabat", "category": "burger", "latitude": 34.015785, "longitude": -6.840006}
+{"restaurant_id": "R-080", "name": "La Table Anfa #80", "city": "Fès", "category": "marocain", "latitude": 33.983698, "longitude": -4.994661}
+{"restaurant_id": "R-081", "name": "Délices Menara #81", "city": "Marrakech", "category": "salade", "latitude": 31.59947, "longitude": -7.949096}
+{"restaurant_id": "R-082", "name": "Délices Anfa #82", "city": "Fès", "category": "burger", "latitude": 34.004195, "longitude": -4.992023}
+{"restaurant_id": "R-083", "name": "Chez Anfa #83", "city": "Fès", "category": "sushi", "latitude": 34.031294, "longitude": -5.017468}
+{"restaurant_id": "R-084", "name": "Express Marina #84", "city": "Agadir", "category": "sushi", "latitude": 30.411876, "longitude": -9.594265}
+{"restaurant_id": "R-085", "name": "O' Gourmet #85", "city": "Casablanca", "category": "burger", "latitude": 33.567491, "longitude": -7.583401}
+{"restaurant_id": "R-086", "name": "Bistro Majorelle #86", "city": "Agadir", "category": "salade", "latitude": 30.423173, "longitude": -9.621004}
+{"restaurant_id": "R-087", "name": "Délices Medina #87", "city": "Tanger", "category": "sushi", "latitude": 35.742203, "longitude": -5.820892}
+{"restaurant_id": "R-088", "name": "Le Comptoir Menara #88", "city": "Fès", "category": "salade", "latitude": 34.05426, "longitude": -5.029011}
+{"restaurant_id": "R-089", "name": "Kiosque Gourmet #89", "city": "Marrakech", "category": "marocain", "latitude": 31.601288, "longitude": -8.017403}
+{"restaurant_id": "R-090", "name": "Bistro Anfa #90", "city": "Tanger", "category": "tacos", "latitude": 35.790391, "longitude": -5.827946}
+{"restaurant_id": "R-091", "name": "Bistro Anfa #91", "city": "Agadir", "category": "dessert", "latitude": 30.407319, "longitude": -9.585615}
+{"restaurant_id": "R-092", "name": "Kiosque Anfa #92", "city": "Casablanca", "category": "tacos", "latitude": 33.550607, "longitude": -7.565471}
+{"restaurant_id": "R-093", "name": "Dar Kasbah #93", "city": "Agadir", "category": "asiatique", "latitude": 30.407736, "longitude": -9.570233}
+{"restaurant_id": "R-094", "name": "Kiosque Majorelle #94", "city": "Tanger", "category": "sushi", "latitude": 35.772906, "longitude": -5.794969}
+{"restaurant_id": "R-095", "name": "Kiosque Corniche #95", "city": "Fès", "category": "salade", "latitude": 34.013506, "longitude": -4.982599}
+{"restaurant_id": "R-096", "name": "Corner Corniche #96", "city": "Fès", "category": "dessert", "latitude": 34.02193, "longitude": -4.976023}
+{"restaurant_id": "R-097", "name": "Bistro Bacha #97", "city": "Agadir", "category": "asiatique", "latitude": 30.447942, "longitude": -9.570911}
+{"restaurant_id": "R-098", "name": "Délices Gourmet #98", "city": "Marrakech", "category": "asiatique", "latitude": 31.611468, "longitude": -8.014901}
+{"restaurant_id": "R-099", "name": "O' Zitoune #99", "city": "Marrakech", "category": "marocain", "latitude": 31.615077, "longitude": -7.977888}
+{"restaurant_id": "R-100", "name": "Chez Anfa #100", "city": "Rabat", "category": "sushi", "latitude": 34.036416, "longitude": -6.825086}
+{"restaurant_id": "R-101", "name": "Saveurs Zitoune #101", "city": "Casablanca", "category": "dessert", "latitude": 33.576509, "longitude": -7.596538}
+{"restaurant_id": "R-102", "name": "Saveurs Corniche #102", "city": "Rabat", "category": "dessert", "latitude": 34.042484, "longitude": -6.805915}
+{"restaurant_id": "R-103", "name": "Bistro Atlas #103", "city": "Casablanca", "category": "dessert", "latitude": 33.608519, "longitude": -7.605911}
+{"restaurant_id": "R-104", "name": "Royal Sultan #104", "city": "Tanger", "category": "dessert", "latitude": 35.778271, "longitude": -5.810011}
+{"restaurant_id": "R-105", "name": "Chez Bacha #105", "city": "Rabat", "category": "asiatique", "latitude": 34.015767, "longitude": -6.879278}
+{"restaurant_id": "R-106", "name": "Palais Océan #106", "city": "Marrakech", "category": "dessert", "latitude": 31.65674, "longitude": -7.947537}
+{"restaurant_id": "R-107", "name": "Atelier Anfa #107", "city": "Fès", "category": "pizza", "latitude": 34.025451, "longitude": -4.99476}
+{"restaurant_id": "R-108", "name": "Maison Menara #108", "city": "Casablanca", "category": "dessert", "latitude": 33.570036, "longitude": -7.625777}
+{"restaurant_id": "R-109", "name": "Chez Majorelle #109", "city": "Tanger", "category": "salade", "latitude": 35.745648, "longitude": -5.813102}
+{"restaurant_id": "R-110", "name": "Kiosque Menara #110", "city": "Tanger", "category": "burger", "latitude": 35.753225, "longitude": -5.807207}
+{"restaurant_id": "R-111", "name": "Palais Kasbah #111", "city": "Tanger", "category": "pizza", "latitude": 35.723667, "longitude": -5.797846}
+{"restaurant_id": "R-112", "name": "Kiosque Oasis #112", "city": "Rabat", "category": "tacos", "latitude": 33.984121, "longitude": -6.879118}
+{"restaurant_id": "R-113", "name": "Corner Atlas #113", "city": "Rabat", "category": "marocain", "latitude": 34.030607, "longitude": -6.862516}
+{"restaurant_id": "R-114", "name": "Express Gourmet #114", "city": "Tanger", "category": "tacos", "latitude": 35.756703, "longitude": -5.853501}
+{"restaurant_id": "R-115", "name": "Express Marina #115", "city": "Marrakech", "category": "sushi", "latitude": 31.666599, "longitude": -7.963631}
+{"restaurant_id": "R-116", "name": "Le Comptoir Marina #116", "city": "Rabat", "category": "burger", "latitude": 33.982954, "longitude": -6.856643}
+{"restaurant_id": "R-117", "name": "Saveurs Sultan #117", "city": "Agadir", "category": "dessert", "latitude": 30.403666, "longitude": -9.590732}
+{"restaurant_id": "R-118", "name": "Le Comptoir Sultan #118", "city": "Agadir", "category": "marocain", "latitude": 30.449598, "longitude": -9.570077}
+{"restaurant_id": "R-119", "name": "Kiosque Marina #119", "city": "Fès", "category": "tacos", "latitude": 34.040711, "longitude": -5.020024}
+{"restaurant_id": "R-120", "name": "Le Comptoir Kasbah #120", "city": "Tanger", "category": "salade", "latitude": 35.771303, "longitude": -5.872988}
+{"restaurant_id": "R-121", "name": "Le Comptoir Anfa #121", "city": "Tanger", "category": "asiatique", "latitude": 35.796363, "longitude": -5.823153}
+{"restaurant_id": "R-122", "name": "Saveurs Océan #122", "city": "Tanger", "category": "sushi", "latitude": 35.778204, "longitude": -5.796762}
+{"restaurant_id": "R-123", "name": "Bistro Anfa #123", "city": "Marrakech", "category": "asiatique", "latitude": 31.655559, "longitude": -7.973702}
+{"restaurant_id": "R-124", "name": "Corner Corniche #124", "city": "Marrakech", "category": "marocain", "latitude": 31.596433, "longitude": -7.95057}
+{"restaurant_id": "R-125", "name": "Express Marina #125", "city": "Rabat", "category": "asiatique", "latitude": 34.034355, "longitude": -6.854688}
+{"restaurant_id": "R-126", "name": "Maison Majorelle #126", "city": "Tanger", "category": "salade", "latitude": 35.73647, "longitude": -5.810173}
+{"restaurant_id": "R-127", "name": "Atelier Marina #127", "city": "Marrakech", "category": "burger", "latitude": 31.645595, "longitude": -7.998999}
+{"restaurant_id": "R-128", "name": "Le Comptoir Gourmet #128", "city": "Casablanca", "category": "marocain", "latitude": 33.590706, "longitude": -7.590714}
+{"restaurant_id": "R-129", "name": "Délices Sultan #129", "city": "Rabat", "category": "asiatique", "latitude": 34.020166, "longitude": -6.818165}
+{"restaurant_id": "R-130", "name": "Chez Anfa #130", "city": "Casablanca", "category": "burger", "latitude": 33.588443, "longitude": -7.605304}
+{"restaurant_id": "R-131", "name": "Bistro Kasbah #131", "city": "Fès", "category": "salade", "latitude": 34.020574, "longitude": -5.01376}
+{"restaurant_id": "R-132", "name": "La Table Sultan #132", "city": "Agadir", "category": "salade", "latitude": 30.4241, "longitude": -9.61357}
+{"restaurant_id": "R-133", "name": "Palais Gourmet #133", "city": "Rabat", "category": "tacos", "latitude": 34.006144, "longitude": -6.82217}
+{"restaurant_id": "R-134", "name": "Chez Gourmet #134", "city": "Agadir", "category": "sushi", "latitude": 30.446888, "longitude": -9.61598}
+{"restaurant_id": "R-135", "name": "Le Comptoir Menara #135", "city": "Fès", "category": "burger", "latitude": 33.993629, "longitude": -5.029601}
+{"restaurant_id": "R-136", "name": "Dar Sultan #136", "city": "Rabat", "category": "burger", "latitude": 34.023631, "longitude": -6.859655}
+{"restaurant_id": "R-137", "name": "Palais Océan #137", "city": "Casablanca", "category": "burger", "latitude": 33.58413, "longitude": -7.569577}
+{"restaurant_id": "R-138", "name": "Express Bacha #138", "city": "Casablanca", "category": "pizza", "latitude": 33.570652, "longitude": -7.594562}
+{"restaurant_id": "R-139", "name": "O' Menara #139", "city": "Rabat", "category": "pizza", "latitude": 34.019118, "longitude": -6.815831}
+{"restaurant_id": "R-140", "name": "Le Comptoir Marina #140", "city": "Tanger", "category": "asiatique", "latitude": 35.769856, "longitude": -5.869711}
+{"restaurant_id": "R-141", "name": "Le Comptoir Gourmet #141", "city": "Rabat", "category": "burger", "latitude": 33.990376, "longitude": -6.820445}
+{"restaurant_id": "R-142", "name": "Kiosque Kasbah #142", "city": "Fès", "category": "marocain", "latitude": 34.00853, "longitude": -4.97512}
+{"restaurant_id": "R-143", "name": "O' Marina #143", "city": "Marrakech", "category": "dessert", "latitude": 31.639182, "longitude": -7.97233}
+{"restaurant_id": "R-144", "name": "Kiosque Gourmet #144", "city": "Agadir", "category": "tacos", "latitude": 30.437841, "longitude": -9.616928}
+{"restaurant_id": "R-145", "name": "Chez Océan #145", "city": "Casablanca", "category": "sushi", "latitude": 33.577259, "longitude": -7.617277}
+{"restaurant_id": "R-146", "name": "Palais Marina #146", "city": "Tanger", "category": "asiatique", "latitude": 35.757093, "longitude": -5.871389}
+{"restaurant_id": "R-147", "name": "Palais Menara #147", "city": "Marrakech", "category": "burger", "latitude": 31.625823, "longitude": -7.966109}
+{"restaurant_id": "R-148", "name": "Saveurs Medina #148", "city": "Marrakech", "category": "marocain", "latitude": 31.633065, "longitude": -7.969289}
+{"restaurant_id": "R-149", "name": "Le Comptoir Atlas #149", "city": "Marrakech", "category": "sushi", "latitude": 31.602774, "longitude": -7.996491}
+{"restaurant_id": "R-150", "name": "Bistro Medina #150", "city": "Agadir", "category": "burger", "latitude": 30.425296, "longitude": -9.613773}
+{"restaurant_id": "R-151", "name": "Royal Kasbah #151", "city": "Tanger", "category": "burger", "latitude": 35.759004, "longitude": -5.867565}
+{"restaurant_id": "R-152", "name": "Palais Zitoune #152", "city": "Casablanca", "category": "dessert", "latitude": 33.581397, "longitude": -7.627731}
+{"restaurant_id": "R-153", "name": "Kiosque Oasis #153", "city": "Rabat", "category": "pizza", "latitude": 34.046614, "longitude": -6.8355}
+{"restaurant_id": "R-154", "name": "Royal Oasis #154", "city": "Rabat", "category": "asiatique", "latitude": 34.016278, "longitude": -6.859347}
+{"restaurant_id": "R-155", "name": "Délices Menara #155", "city": "Fès", "category": "dessert", "latitude": 34.017438, "longitude": -5.040501}
+{"restaurant_id": "R-156", "name": "La Table Zitoune #156", "city": "Marrakech", "category": "dessert", "latitude": 31.643111, "longitude": -7.952481}
+{"restaurant_id": "R-157", "name": "Palais Majorelle #157", "city": "Marrakech", "category": "dessert", "latitude": 31.612557, "longitude": -7.945485}
+{"restaurant_id": "R-158", "name": "Bistro Medina #158", "city": "Fès", "category": "pizza", "latitude": 34.003261, "longitude": -5.021938}
+{"restaurant_id": "R-159", "name": "Délices Menara #159", "city": "Tanger", "category": "pizza", "latitude": 35.762907, "longitude": -5.84094}
+{"restaurant_id": "R-160", "name": "Express Détroit #160", "city": "Rabat", "category": "salade", "latitude": 34.020779, "longitude": -6.846237}
+{"restaurant_id": "R-161", "name": "O' Kasbah #161", "city": "Casablanca", "category": "marocain", "latitude": 33.543581, "longitude": -7.606758}
+{"restaurant_id": "R-162", "name": "Le Comptoir Atlas #162", "city": "Agadir", "category": "asiatique", "latitude": 30.465652, "longitude": -9.58939}
+{"restaurant_id": "R-163", "name": "O' Kasbah #163", "city": "Rabat", "category": "sushi", "latitude": 33.981994, "longitude": -6.848961}
+{"restaurant_id": "R-164", "name": "Bistro Medina #164", "city": "Rabat", "category": "tacos", "latitude": 34.032717, "longitude": -6.869282}
+{"restaurant_id": "R-165", "name": "Royal Sultan #165", "city": "Agadir", "category": "burger", "latitude": 30.409674, "longitude": -9.571322}
+{"restaurant_id": "R-166", "name": "Bistro Kasbah #166", "city": "Tanger", "category": "marocain", "latitude": 35.731071, "longitude": -5.858751}
+{"restaurant_id": "R-167", "name": "Corner Medina #167", "city": "Fès", "category": "sushi", "latitude": 34.0002, "longitude": -4.9846}
+{"restaurant_id": "R-168", "name": "Atelier Détroit #168", "city": "Tanger", "category": "salade", "latitude": 35.760119, "longitude": -5.808356}
+{"restaurant_id": "R-169", "name": "Corner Marina #169", "city": "Marrakech", "category": "burger", "latitude": 31.635894, "longitude": -7.968305}
+{"restaurant_id": "R-170", "name": "Royal Majorelle #170", "city": "Rabat", "category": "asiatique", "latitude": 34.00851, "longitude": -6.837447}
+{"restaurant_id": "R-171", "name": "Bistro Corniche #171", "city": "Fès", "category": "dessert", "latitude": 34.003842, "longitude": -5.032708}
+{"restaurant_id": "R-172", "name": "Express Anfa #172", "city": "Agadir", "category": "marocain", "latitude": 30.406485, "longitude": -9.576056}
+{"restaurant_id": "R-173", "name": "Palais Majorelle #173", "city": "Casablanca", "category": "salade", "latitude": 33.589518, "longitude": -7.564887}
+{"restaurant_id": "R-174", "name": "Bistro Atlas #174", "city": "Tanger", "category": "sushi", "latitude": 35.7296, "longitude": -5.796772}
+{"restaurant_id": "R-175", "name": "Corner Menara #175", "city": "Marrakech", "category": "tacos", "latitude": 31.624724, "longitude": -7.979024}
+{"restaurant_id": "R-176", "name": "Palais Océan #176", "city": "Tanger", "category": "pizza", "latitude": 35.752298, "longitude": -5.821617}
+{"restaurant_id": "R-177", "name": "Bistro Détroit #177", "city": "Rabat", "category": "tacos", "latitude": 34.058436, "longitude": -6.854515}
+{"restaurant_id": "R-178", "name": "Délices Medina #178", "city": "Agadir", "category": "dessert", "latitude": 30.455941, "longitude": -9.569913}
+{"restaurant_id": "R-179", "name": "La Table Oasis #179", "city": "Fès", "category": "dessert", "latitude": 34.035597, "longitude": -4.987048}
+{"restaurant_id": "R-180", "name": "Express Medina #180", "city": "Fès", "category": "pizza", "latitude": 33.996882, "longitude": -4.993048}
+{"restaurant_id": "R-181", "name": "Palais Medina #181", "city": "Marrakech", "category": "marocain", "latitude": 31.624218, "longitude": -8.013225}
+{"restaurant_id": "R-182", "name": "Bistro Océan #182", "city": "Agadir", "category": "tacos", "latitude": 30.44332, "longitude": -9.565826}
+{"restaurant_id": "R-183", "name": "Kiosque Atlas #183", "city": "Casablanca", "category": "salade", "latitude": 33.556569, "longitude": -7.599813}
+{"restaurant_id": "R-184", "name": "Royal Anfa #184", "city": "Rabat", "category": "marocain", "latitude": 34.026174, "longitude": -6.818198}
+{"restaurant_id": "R-185", "name": "Le Comptoir Marina #185", "city": "Rabat", "category": "sushi", "latitude": 34.050567, "longitude": -6.832023}
+{"restaurant_id": "R-186", "name": "Atelier Marina #186", "city": "Rabat", "category": "asiatique", "latitude": 33.992349, "longitude": -6.844708}
+{"restaurant_id": "R-187", "name": "O' Oasis #187", "city": "Marrakech", "category": "asiatique", "latitude": 31.590252, "longitude": -7.956729}
+{"restaurant_id": "R-188", "name": "Le Comptoir Majorelle #188", "city": "Marrakech", "category": "sushi", "latitude": 31.665119, "longitude": -7.942088}
+{"restaurant_id": "R-189", "name": "Palais Bacha #189", "city": "Marrakech", "category": "dessert", "latitude": 31.626047, "longitude": -7.99693}
+{"restaurant_id": "R-190", "name": "Le Comptoir Gourmet #190", "city": "Tanger", "category": "asiatique", "latitude": 35.750009, "longitude": -5.845283}
+{"restaurant_id": "R-191", "name": "Dar Menara #191", "city": "Marrakech", "category": "burger", "latitude": 31.642158, "longitude": -7.999142}
+{"restaurant_id": "R-192", "name": "Atelier Marina #192", "city": "Fès", "category": "pizza", "latitude": 34.037714, "longitude": -4.981173}
+{"restaurant_id": "R-193", "name": "Express Détroit #193", "city": "Marrakech", "category": "marocain", "latitude": 31.617686, "longitude": -7.970171}
+{"restaurant_id": "R-194", "name": "Délices Détroit #194", "city": "Fès", "category": "burger", "latitude": 34.035774, "longitude": -4.995065}
+{"restaurant_id": "R-195", "name": "Atelier Oasis #195", "city": "Rabat", "category": "tacos", "latitude": 34.032607, "longitude": -6.856885}
+{"restaurant_id": "R-196", "name": "Express Zitoune #196", "city": "Tanger", "category": "pizza", "latitude": 35.778089, "longitude": -5.866789}
+{"restaurant_id": "R-197", "name": "Palais Anfa #197", "city": "Marrakech", "category": "salade", "latitude": 31.603551, "longitude": -8.010527}
+{"restaurant_id": "R-198", "name": "Royal Kasbah #198", "city": "Fès", "category": "salade", "latitude": 34.051179, "longitude": -4.981362}
+{"restaurant_id": "R-199", "name": "Kiosque Bacha #199", "city": "Marrakech", "category": "asiatique", "latitude": 31.649225, "longitude": -7.994003}
+{"restaurant_id": "R-200", "name": "Le Comptoir Océan #200", "city": "Casablanca", "category": "asiatique", "latitude": 33.593432, "longitude": -7.611751}

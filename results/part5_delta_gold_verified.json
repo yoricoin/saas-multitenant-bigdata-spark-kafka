@@ -1,0 +1,124 @@
+{
+  "gold_row_count": 12,
+  "gold_rows": [
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Agadir",
+      "nb_commandes": "7",
+      "nb_livrees": "2",
+      "ca_mad": "639.71"
+    },
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Casablanca",
+      "nb_commandes": "3",
+      "nb_livrees": "1",
+      "ca_mad": "244.38"
+    },
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Fès",
+      "nb_commandes": "3",
+      "nb_livrees": "0",
+      "ca_mad": "0.0"
+    },
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Marrakech",
+      "nb_commandes": "7",
+      "nb_livrees": "3",
+      "ca_mad": "1063.61"
+    },
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Rabat",
+      "nb_commandes": "8",
+      "nb_livrees": "4",
+      "ca_mad": "1397.86"
+    },
+    {
+      "window_start": "2026-12-16 17:10:00",
+      "window_end": "2026-12-16 17:20:00",
+      "city": "Tanger",
+      "nb_commandes": "6",
+      "nb_livrees": "2",
+      "ca_mad": "306.59"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Agadir",
+      "nb_commandes": "155",
+      "nb_livrees": "78",
+      "ca_mad": "23408.1"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Casablanca",
+      "nb_commandes": "134",
+      "nb_livrees": "64",
+      "ca_mad": "18465.21"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Fès",
+      "nb_commandes": "243",
+      "nb_livrees": "120",
+      "ca_mad": "31504.22"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Marrakech",
+      "nb_commandes": "210",
+      "nb_livrees": "108",
+      "ca_mad": "28367.45"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Rabat",
+      "nb_commandes": "216",
+      "nb_livrees": "94",
+      "ca_mad": "26921.74"
+    },
+    {
+      "window_start": "2026-12-16 17:20:00",
+      "window_end": "2026-12-16 17:30:00",
+      "city": "Tanger",
+      "nb_commandes": "180",
+      "nb_livrees": "95",
+      "ca_mad": "27853.77"
+    }
+  ],
+  "describe_history": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-16 17:34:35.475000",
+      "operation": "WRITE",
+      "operationMetrics": {
+        "numOutputRows": "12",
+        "numOutputBytes": "2093",
+        "numFiles": "1"
+      }
+    },
+    {
+      "version": 0,
+      "timestamp": "2026-12-16 17:31:43.323000",
+      "operation": "STREAMING UPDATE",
+      "operationMetrics": {
+        "numOutputRows": "0",
+        "numRemovedFiles": "0",
+        "numAddedFiles": "0",
+        "numOutputBytes": "751"
+      }
+    }
+  ]
+}

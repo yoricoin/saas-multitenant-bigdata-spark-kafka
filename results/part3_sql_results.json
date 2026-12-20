@@ -1,0 +1,153 @@
+{
+  "ca_city_dataframe_time_sec": 6.433,
+  "total_part3_time_sec": 25.229,
+  "udf_time_sec": 3.604,
+  "native_when_time_sec": 0.642,
+  "speedup_native_vs_udf": 5.62,
+  "silver_output_path": "lake\\silver\\orders_history",
+  "ca_by_city": [
+    {
+      "city": "Fès",
+      "nb_commandes": 5308,
+      "ca_total_mad": 1481047.18,
+      "panier_moyen_mad": 279.02
+    },
+    {
+      "city": "Marrakech",
+      "nb_commandes": 4964,
+      "ca_total_mad": 1377909.4,
+      "panier_moyen_mad": 277.58
+    },
+    {
+      "city": "Rabat",
+      "nb_commandes": 4372,
+      "ca_total_mad": 1214752.16,
+      "panier_moyen_mad": 277.85
+    },
+    {
+      "city": "Tanger",
+      "nb_commandes": 3785,
+      "ca_total_mad": 1059959.36,
+      "panier_moyen_mad": 280.04
+    },
+    {
+      "city": "Agadir",
+      "nb_commandes": 3479,
+      "ca_total_mad": 957618.99,
+      "panier_moyen_mad": 275.26
+    },
+    {
+      "city": "Casablanca",
+      "nb_commandes": 3098,
+      "ca_total_mad": 862813.33,
+      "panier_moyen_mad": 278.51
+    }
+  ],
+  "ca_by_category_city_top15": [
+    {
+      "city": "Agadir",
+      "category": "asiatique",
+      "nb_commandes": 628,
+      "ca_total_mad": 178362.97,
+      "panier_moyen_mad": 284.02
+    },
+    {
+      "city": "Agadir",
+      "category": "dessert",
+      "nb_commandes": 647,
+      "ca_total_mad": 176070.27,
+      "panier_moyen_mad": 272.13
+    },
+    {
+      "city": "Agadir",
+      "category": "tacos",
+      "nb_commandes": 609,
+      "ca_total_mad": 162197.73,
+      "panier_moyen_mad": 266.33
+    },
+    {
+      "city": "Agadir",
+      "category": "burger",
+      "nb_commandes": 483,
+      "ca_total_mad": 127719.64,
+      "panier_moyen_mad": 264.43
+    },
+    {
+      "city": "Agadir",
+      "category": "salade",
+      "nb_commandes": 372,
+      "ca_total_mad": 102980.06,
+      "panier_moyen_mad": 276.83
+    },
+    {
+      "city": "Agadir",
+      "category": "marocain",
+      "nb_commandes": 261,
+      "ca_total_mad": 74002.24,
+      "panier_moyen_mad": 283.53
+    },
+    {
+      "city": "Agadir",
+      "category": "sushi",
+      "nb_commandes": 254,
+      "ca_total_mad": 71033.54,
+      "panier_moyen_mad": 279.66
+    },
+    {
+      "city": "Agadir",
+      "category": "pizza",
+      "nb_commandes": 225,
+      "ca_total_mad": 65252.54,
+      "panier_moyen_mad": 290.01
+    },
+    {
+      "city": "Casablanca",
+      "category": "dessert",
+      "nb_commandes": 603,
+      "ca_total_mad": 166374.23,
+      "panier_moyen_mad": 275.91
+    },
+    {
+      "city": "Casablanca",
+      "category": "marocain",
+      "nb_commandes": 511,
+      "ca_total_mad": 141200.02,
+      "panier_moyen_mad": 276.32
+    },
+    {
+      "city": "Casablanca",
+      "category": "burger",
+      "nb_commandes": 485,
+      "ca_total_mad": 137055.62,
+      "panier_moyen_mad": 282.59
+    },
+    {
+      "city": "Casablanca",
+      "category": "asiatique",
+      "nb_commandes": 357,
+      "ca_total_mad": 101193.22,
+      "panier_moyen_mad": 283.45
+    },
+    {
+      "city": "Casablanca",
+      "category": "salade",
+      "nb_commandes": 357,
+      "ca_total_mad": 99670.38,
+      "panier_moyen_mad": 279.19
+    },
+    {
+      "city": "Casablanca",
+      "category": "tacos",
+      "nb_commandes": 370,
+      "ca_total_mad": 99491.19,
+      "panier_moyen_mad": 268.9
+    },
+    {
+      "city": "Casablanca",
+      "category": "sushi",
+      "nb_commandes": 285,
+      "ca_total_mad": 83295.16,
+      "panier_moyen_mad": 292.26
+    }
+  ]
+}

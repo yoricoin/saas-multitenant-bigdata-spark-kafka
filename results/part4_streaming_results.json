@@ -1,0 +1,222 @@
+{
+  "timestamp_utc": "2026-12-16T17:30:46.681596+00:00",
+  "source": "kafka",
+  "bronze_raw_path": "lake/bronze/orders_raw",
+  "watermark": "10 minutes",
+  "late_event_15min_behavior": "Un événement arrivant avec 15 minutes de retard a un event_time inférieur au watermark (max_event_time - 10 minutes). Spark le comptabilise dans numRowsDroppedByWatermark et ne met pas à jour l'état de la fenêtre correspondante.",
+  "progress_snapshots": [
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 84.16918005190433,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 84.16918005190433,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_console_raw_append",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 57.41901526388822,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 84.16918005190433,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_city_status_complete",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 63.368009716428155,
+      "eventTime": {},
+      "stateOperators": [
+        {
+          "numRowsTotal": 48,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_watermark_10min",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 69.15629322268326,
+      "eventTime": {
+        "avg": "2026-12-16T17:27:40.710Z",
+        "max": "2026-12-16T17:28:39.000Z",
+        "min": "2026-12-16T17:13:02.000Z",
+        "watermark": "1970-01-01T00:00:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "numRowsTotal": 64,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_console_raw_append",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 57.41901526388822,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 84.16918005190433,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_city_status_complete",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 63.368009716428155,
+      "eventTime": {},
+      "stateOperators": [
+        {
+          "numRowsTotal": 48,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_watermark_10min",
+      "batchId": 1,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "eventTime": {
+        "watermark": "2026-12-16T17:18:39.000Z"
+      },
+      "stateOperators": [
+        {
+          "numRowsTotal": 55,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_console_raw_append",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 57.41901526388822,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 84.16918005190433,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_city_status_complete",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 63.368009716428155,
+      "eventTime": {},
+      "stateOperators": [
+        {
+          "numRowsTotal": 48,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_watermark_10min",
+      "batchId": 1,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "eventTime": {
+        "watermark": "2026-12-16T17:18:39.000Z"
+      },
+      "stateOperators": [
+        {
+          "numRowsTotal": 55,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_console_raw_append",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 57.41901526388822,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_bronze_orders_raw",
+      "batchId": 1,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "eventTime": {},
+      "stateOperators": []
+    },
+    {
+      "query": "part4_city_status_complete",
+      "batchId": 0,
+      "numInputRows": 1200,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 63.368009716428155,
+      "eventTime": {},
+      "stateOperators": [
+        {
+          "numRowsTotal": 48,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    },
+    {
+      "query": "part4_watermark_10min",
+      "batchId": 1,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "eventTime": {
+        "watermark": "2026-12-16T17:18:39.000Z"
+      },
+      "stateOperators": [
+        {
+          "numRowsTotal": 55,
+          "numRowsDroppedByWatermark": 0
+        }
+      ]
+    }
+  ]
+}

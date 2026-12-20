@@ -1,0 +1,422 @@
+{
+  "alerts": [
+    {
+      "alert_id": "ALT-001",
+      "tenant_id": "T-ATLAS",
+      "entity_id": "T-ATLAS:U-001",
+      "anomaly_type": "EXCESSIVE_ROLES_USER",
+      "metric_value": 5,
+      "reason": "Utilisateur cumulant 5 rôles (> seuil 3)",
+      "severity": "WARNING",
+      "recommended_action": "Réduire les rôles assignés à <= 3 (moindre privilège)",
+      "status": "OPEN",
+      "resolved_by": null,
+      "resolved_at": null,
+      "resolution_note": null
+    },
+    {
+      "alert_id": "ALT-002",
+      "tenant_id": "T-OCEAN",
+      "entity_id": "T-OCEAN:U-002",
+      "anomaly_type": "EXCESSIVE_ROLES_USER",
+      "metric_value": 4,
+      "reason": "Utilisateur cumulant 4 rôles (> seuil 3)",
+      "severity": "WARNING",
+      "recommended_action": "Réduire les rôles assignés à <= 3 (moindre privilège)",
+      "status": "OPEN",
+      "resolved_by": null,
+      "resolved_at": null,
+      "resolution_note": null
+    },
+    {
+      "alert_id": "ALT-003",
+      "tenant_id": "T-MEDINA",
+      "entity_id": "T-MEDINA:RES-EXPORTS",
+      "anomaly_type": "OVER_EXPOSED_RESOURCE",
+      "metric_value": 5,
+      "reason": "Ressource sensible accessible par 5 rôles (> seuil 3)",
+      "severity": "WARNING",
+      "recommended_action": "Restreindre l'accès des rôles non essentiels sur la ressource sensible",
+      "status": "OPEN",
+      "resolved_by": null,
+      "resolved_at": null,
+      "resolution_note": null
+    },
+    {
+      "alert_id": "ALT-004",
+      "tenant_id": "T-ATLAS",
+      "entity_id": "T-ATLAS:U-007",
+      "anomaly_type": "CROSS_TENANT_VIOLATION",
+      "metric_value": 1,
+      "reason": "Lien inter-tenant non autorisé vers T-MEDINA:RES-BILLING (T-MEDINA)",
+      "severity": "CRITICAL",
+      "recommended_action": "Révoquer l'accès inter-tenant et isoler le jeton IAM",
+      "status": "OPEN",
+      "resolved_by": null,
+      "resolved_at": null,
+      "resolution_note": null
+    }
+  ],
+  "live_city_deltas": {
+    "Casablanca": {
+      "orders": 60,
+      "delivered": 22,
+      "ca_mad": 5669.12,
+      "cancelled": 7
+    }
+  },
+  "live_orders_injected": 60,
+  "live_revenue_added_mad": 5669.12,
+  "recent_live_orders": [
+    {
+      "order_id": "ORD-LIVE-09CDF6F2",
+      "restaurant_id": "R-039",
+      "customer_id": "CUST-9371",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 454.78,
+      "items_count": 5,
+      "distance_km": 1.09,
+      "courier_id": "COUR-024",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-0F9B6825",
+      "restaurant_id": "R-022",
+      "customer_id": "CUST-2843",
+      "city": "Casablanca",
+      "status": "PREPARING",
+      "amount_mad": 143.73,
+      "items_count": 3,
+      "distance_km": 3.55,
+      "courier_id": "COUR-016",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-3A380A0F",
+      "restaurant_id": "R-039",
+      "customer_id": "CUST-7829",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 427.9,
+      "items_count": 5,
+      "distance_km": 7.04,
+      "courier_id": "COUR-018",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-0B0CED9C",
+      "restaurant_id": "R-137",
+      "customer_id": "CUST-9967",
+      "city": "Casablanca",
+      "status": "CANCELLED",
+      "amount_mad": 427.76,
+      "items_count": 1,
+      "distance_km": 6.39,
+      "courier_id": "COUR-001",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-7922C153",
+      "restaurant_id": "R-036",
+      "customer_id": "CUST-9977",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 393.88,
+      "items_count": 5,
+      "distance_km": 1.08,
+      "courier_id": "COUR-056",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-BA649526",
+      "restaurant_id": "R-101",
+      "customer_id": "CUST-7540",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 200.02,
+      "items_count": 1,
+      "distance_km": 5.83,
+      "courier_id": "COUR-074",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-61EC93AD",
+      "restaurant_id": "R-068",
+      "customer_id": "CUST-9417",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 281.33,
+      "items_count": 4,
+      "distance_km": 7.06,
+      "courier_id": "COUR-070",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-EEF74317",
+      "restaurant_id": "R-161",
+      "customer_id": "CUST-4122",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 386.03,
+      "items_count": 2,
+      "distance_km": 7.58,
+      "courier_id": "COUR-041",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-3AE76E56",
+      "restaurant_id": "R-173",
+      "customer_id": "CUST-8658",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 346.84,
+      "items_count": 3,
+      "distance_km": 1.28,
+      "courier_id": "COUR-076",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-ABC79E6C",
+      "restaurant_id": "R-152",
+      "customer_id": "CUST-3737",
+      "city": "Casablanca",
+      "status": "CANCELLED",
+      "amount_mad": 391.23,
+      "items_count": 5,
+      "distance_km": 7.48,
+      "courier_id": "COUR-039",
+      "event_time": "2026-12-20T20:13:15.868034+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-9ADE3DFF",
+      "restaurant_id": "R-200",
+      "customer_id": "CUST-7850",
+      "city": "Casablanca",
+      "status": "CANCELLED",
+      "amount_mad": 277.9,
+      "items_count": 5,
+      "distance_km": 6.31,
+      "courier_id": "COUR-042",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-D8D6AF63",
+      "restaurant_id": "R-022",
+      "customer_id": "CUST-8954",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 287.94,
+      "items_count": 3,
+      "distance_km": 4.3,
+      "courier_id": "COUR-045",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-EF3638A2",
+      "restaurant_id": "R-108",
+      "customer_id": "CUST-5474",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 305.3,
+      "items_count": 1,
+      "distance_km": 2.45,
+      "courier_id": "COUR-035",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-8BDC55AB",
+      "restaurant_id": "R-021",
+      "customer_id": "CUST-2880",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 345.94,
+      "items_count": 1,
+      "distance_km": 2.78,
+      "courier_id": "COUR-007",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-C36179DC",
+      "restaurant_id": "R-183",
+      "customer_id": "CUST-4573",
+      "city": "Casablanca",
+      "status": "PREPARING",
+      "amount_mad": 205.68,
+      "items_count": 4,
+      "distance_km": 5.03,
+      "courier_id": "COUR-048",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-80B65F64",
+      "restaurant_id": "R-128",
+      "customer_id": "CUST-6242",
+      "city": "Casablanca",
+      "status": "PREPARING",
+      "amount_mad": 278.25,
+      "items_count": 5,
+      "distance_km": 7.86,
+      "courier_id": "COUR-006",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-15D568C8",
+      "restaurant_id": "R-085",
+      "customer_id": "CUST-4272",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 426.91,
+      "items_count": 1,
+      "distance_km": 4.33,
+      "courier_id": "COUR-024",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-9D440D35",
+      "restaurant_id": "R-085",
+      "customer_id": "CUST-8889",
+      "city": "Casablanca",
+      "status": "PREPARING",
+      "amount_mad": 450.74,
+      "items_count": 1,
+      "distance_km": 7.05,
+      "courier_id": "COUR-036",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-1F8983B9",
+      "restaurant_id": "R-145",
+      "customer_id": "CUST-3567",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 140.93,
+      "items_count": 1,
+      "distance_km": 2.98,
+      "courier_id": "COUR-065",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-ACFD1BC9",
+      "restaurant_id": "R-085",
+      "customer_id": "CUST-4445",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 99.89,
+      "items_count": 5,
+      "distance_km": 3.67,
+      "courier_id": "COUR-022",
+      "event_time": "2026-12-20T20:09:31.230657+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-4AE72F73",
+      "restaurant_id": "R-103",
+      "customer_id": "CUST-1591",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 77.26,
+      "items_count": 3,
+      "distance_km": 8.46,
+      "courier_id": "COUR-021",
+      "event_time": "2026-12-20T19:39:14.717505+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-C5CF0C1F",
+      "restaurant_id": "R-101",
+      "customer_id": "CUST-5390",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 120.36,
+      "items_count": 2,
+      "distance_km": 8.29,
+      "courier_id": "COUR-054",
+      "event_time": "2026-12-20T19:39:14.717505+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-A88221B3",
+      "restaurant_id": "R-075",
+      "customer_id": "CUST-4846",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 277.21,
+      "items_count": 3,
+      "distance_km": 3.3,
+      "courier_id": "COUR-021",
+      "event_time": "2026-12-20T19:39:14.717505+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-B130989C",
+      "restaurant_id": "R-103",
+      "customer_id": "CUST-8229",
+      "city": "Casablanca",
+      "status": "PICKED_UP",
+      "amount_mad": 118.97,
+      "items_count": 3,
+      "distance_km": 8.81,
+      "courier_id": "COUR-003",
+      "event_time": "2026-12-20T19:39:14.717505+00:00"
+    },
+    {
+      "order_id": "ORD-LIVE-8B58413B",
+      "restaurant_id": "R-138",
+      "customer_id": "CUST-7897",
+      "city": "Casablanca",
+      "status": "DELIVERED",
+      "amount_mad": 177.34,
+      "items_count": 5,
+      "distance_km": 6.75,
+      "courier_id": "COUR-055",
+      "event_time": "2026-12-20T19:39:14.717505+00:00"
+    }
+  ],
+  "logs": [
+    {
+      "id": "LOG-006",
+      "timestamp": "2026-12-20T20:13:15.868034+00:00",
+      "kind": "SURGE_SIMULATION",
+      "actor": "AKAJJAJ TAHA (Démo)",
+      "tenant": "Casablanca",
+      "summary": "+15 commande(s) sur Casablanca (1479.08 MAD livrés) — Bronze Data Lake"
+    },
+    {
+      "id": "LOG-005",
+      "timestamp": "2026-12-20T20:09:31.230657+00:00",
+      "kind": "SURGE_SIMULATION",
+      "actor": "AKAJJAJ TAHA (Démo)",
+      "tenant": "Casablanca",
+      "summary": "+15 commande(s) sur Casablanca (1787.07 MAD livrés) — Bronze Data Lake"
+    },
+    {
+      "id": "LOG-004",
+      "timestamp": "2026-12-20T19:39:14.717505+00:00",
+      "kind": "SURGE_SIMULATION",
+      "actor": "KAJJAJ Taha (Démo)",
+      "tenant": "Casablanca",
+      "summary": "+15 commande(s) sur Casablanca (1285.06 MAD livrés) — Bronze Data Lake"
+    },
+    {
+      "id": "LOG-003",
+      "timestamp": "2026-12-20T19:37:32.743046+00:00",
+      "kind": "SURGE_SIMULATION",
+      "actor": "KAJJAJ Taha (Démo)",
+      "tenant": "Casablanca",
+      "summary": "+15 commande(s) sur Casablanca (1117.91 MAD livrés) — Bronze Data Lake"
+    },
+    {
+      "id": "LOG-001",
+      "timestamp": "2026-12-16T17:34:35Z",
+      "kind": "PIPELINE_DELTA",
+      "actor": "Spark Structured Streaming",
+      "tenant": "ALL",
+      "summary": "Commit Delta Lake Gold v1 : 12 fenêtres KPI city/10min validées."
+    },
+    {
+      "id": "LOG-002",
+      "timestamp": "2026-12-16T17:40:12Z",
+      "kind": "GRAPH_AUDIT",
+      "actor": "GraphFrames + GraphX",
+      "tenant": "T-ATLAS",
+      "summary": "Détection de 4 anomalies RBAC dont la fuite T-ATLAS:U-007 -> T-MEDINA:RES-BILLING."
+    }
+  ]
+}

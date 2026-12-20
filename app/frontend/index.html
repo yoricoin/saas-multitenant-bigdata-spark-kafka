@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OrderMesh SaaS — Pilotage Multi-Tenant</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<!-- ==================== LOGIN ==================== -->
+<div id="login-screen">
+  <div class="login-card">
+    <div class="login-left">
+      <div>
+        <div class="brand-row"><div class="brand-badge">OM</div><span>OrderMesh SaaS</span></div>
+        <h1>Pilotage Multi-Tenant &amp; Sécurité Temps Réel</h1>
+        <p>
+          Supervision des 200 restaurants, pipeline Médaillon Spark / Kafka / Delta Lake Gold
+          et contrôle d'isolation RBAC par GraphFrames &amp; GraphX (3 tenants).
+        </p>
+      </div>
+      <div style="font-size:11.5px; color:#a7f3d0;">
+        Projet Écosystème Big Data 2 — 5<sup>ème</sup> année EMSI (2026–2027)<br/>
+        <strong>AKAJJAJ TAHA &amp; SOULEIMANI Mohamed Rayan</strong>
+      </div>
+    </div>
+    <div class="login-right">
+      <h2>Connexion au Cockpit</h2>
+      <div class="sub">Accédez à votre périmètre multi-tenant (données Batch &amp; Delta Gold).</div>
+      <div class="field"><label>E-mail</label><input id="login-email" type="email" value="taha.akajjaj@ordermesh-saas.ma"></div>
+      <div class="field">
+        <label>Profil actif</label>
+        <select id="login-role">
+          <option value="AKAJJAJ TAHA (Admin Plateforme)">Admin Plateforme — Tous Tenants</option>
+          <option value="SOULEIMANI M. Rayan (RSSI GraphX)">RSSI / Sécurité Multi-Tenant (GraphX)</option>
+          <option value="Ops Manager (T-ATLAS)">Ops Manager — Tenant T-ATLAS</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" style="width:100%; padding:10px;" onclick="enterApp()">Se connecter →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== APPLICATION ==================== -->
+<div id="app-shell">
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <div class="side-head">
+          <div class="title"><span>OrderMesh.ma</span></div>
+          <div class="sub">SaaS Multi-Tenant Big Data</div>
+        </div>
+        <div class="nav-group">Pilotage</div>
+        <button class="nav-btn active" data-tab="exploitation" onclick="switchTab('exploitation')"><span>Exploitation</span></button>
+        <button class="nav-btn" data-tab="restaurants" onclick="switchTab('restaurants')"><span>Restaurants &amp; Flux</span></button>
+        <button class="nav-btn" data-tab="network" onclick="switchTab('network')"><span>Réseau RBAC (GraphX)</span></button>
+        <button class="nav-btn" data-tab="remediation" onclick="switchTab('remediation')"><span>Remédiation</span><span class="badge" id="nav-alert-badge">4</span></button>
+
+        <div class="nav-group">Analyse &amp; Suivi</div>
+        <button class="nav-btn" data-tab="scenarios" onclick="switchTab('scenarios')"><span>Scénarios</span></button>
+        <button class="nav-btn" data-tab="supervision" onclick="switchTab('supervision')"><span>Supervision</span></button>
+      </div>
+      <div class="side-foot">
+        <div><strong>Tenants isolés :</strong> T-ATLAS · T-MEDINA · T-OCEAN</div>
+        <div style="margin-top:5px;">Spark 3.5.1 · Kafka 3.7 · Delta 3.2</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="top-left">
+          <select id="filter-mode" onchange="refreshOverview()">
+            <option value="CONSOLIDATED">Consolidé (Batch + Delta Gold)</option>
+            <option value="BATCH">Historique Batch (50 000 cmd)</option>
+            <option value="STREAMING">Streaming Gold (10 min)</option>
+          </select>
+          <select id="filter-city" onchange="refreshOverview()">
+            <option value="ALL">Toutes les villes (6)</option>
+            <option value="Casablanca">Casablanca</option>
+            <option value="Rabat">Rabat</option>
+            <option value="Marrakech">Marrakech</option>
+            <option value="Fès">Fès</option>
+            <option value="Tanger">Tanger</option>
+            <option value="Agadir">Agadir</option>
+          </select>
+          <span class="rev-chip" id="rev-chip">delta-v1</span>
+          <span class="live-pill"><span class="dot-live"></span> Temps réel</span>
+        </div>
+        <div class="top-right">
+          <button class="btn btn-accent btn-sm" onclick="toggleSoutenance()">Mode Soutenance</button>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <div class="brand-badge" id="user-avatar" style="width:28px; height:28px; font-size:11px; border-radius:50%;">AT</div>
+            <span id="user-name" style="font-size:12px; font-weight:700;">AKAJJAJ TAHA</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="logoutApp()">Quitter</button>
+        </div>
+      </header>
+
+      <!-- BANDEAU MODE SOUTENANCE -->
+      <div id="soutenance-banner">
+        <div>
+          <div id="sout-title" style="font-weight:800; font-size:13.5px;">Mode Soutenance</div>
+          <div id="sout-desc" style="font-size:12px; color:#d1fae5; margin-top:2px;"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-shrink:0;">
+          <button class="btn btn-outline btn-sm" onclick="stepSoutenance(-1)">← Précédent</button>
+          <button class="btn btn-accent btn-sm" onclick="stepSoutenance(1)">Suivant →</button>
+          <button class="btn btn-outline btn-sm" onclick="toggleSoutenance(false)">Fermer</button>
+        </div>
+      </div>
+
+      <div class="content">
+        <!-- TAB 1: EXPLOITATION (Atlas-style) -->
+        <section id="tab-exploitation" class="tab-panel active">
+          <div class="page-head">
+            <div><h1>Exploitation du réseau SaaS</h1><p>Vue géographique des 200 restaurants, priorités de charge et indicateurs Delta Lake Gold</p></div>
+            <button class="btn btn-outline btn-sm" onclick="refreshOverview()">↻ Actualiser</button>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card"><div class="kpi-label">Restaurants Actifs</div><div class="kpi-val" id="kpi-rest">200</div><div class="kpi-sub">6 villes · 8 catégories</div></div>
+            <div class="kpi-card"><div class="kpi-label" id="kpi-batch-lbl">Commandes Batch (50k)</div><div class="kpi-val" id="kpi-batch">50 000</div><div class="kpi-sub">25 006 livrées (50,01 %)</div></div>
+            <div class="kpi-card"><div class="kpi-label">Flux Silver Dédupliqué</div><div class="kpi-val" id="kpi-stream">1 172</div><div class="kpi-sub">Watermark 10 min</div></div>
+            <div class="kpi-card"><div class="kpi-label">Chiffre d'Affaires</div><div class="kpi-val" id="kpi-gold-ca">6 954 100 MAD</div><div class="kpi-sub">Batch + Delta Gold</div></div>
+            <div class="kpi-card"><div class="kpi-label">Alertes RBAC Ouvertes</div><div class="kpi-val" style="color:var(--red)" id="kpi-alerts">4</div><div class="kpi-sub">1 fuite cross-tenant</div></div>
+          </div>
+
+          <div class="atlas-grid">
+            <div class="card">
+              <div class="card-title"><span>Carte des 200 restaurants (GPS réel)</span><span class="pill pill-green">Charge &amp; Flux</span></div>
+              <div class="svg-box"><svg id="morocco-map" viewBox="0 0 640 320" style="width:100%; height:295px; display:block;"></svg></div>
+              <div class="timeline-bar">
+                <strong>Chronologie :</strong>
+                <input id="timeline-slider" type="range" min="0" max="23" value="23" oninput="onTimelineInput(this.value)">
+                <span id="timeline-label" style="font-size:11.8px; font-weight:700; color:#065f46;">Cumul 24h</span>
+                <button class="btn btn-outline btn-sm" onclick="resetTimeline()">Cumul</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>Priorités (Top restaurants chargés)</span><a href="#" onclick="switchTab('restaurants');return false;" style="font-size:11.5px; color:var(--accent); font-weight:700;">Catalogue →</a></div>
+              <div id="priorities-list"></div>
+            </div>
+          </div>
+
+          <div class="grid-eq">
+            <div class="card">
+              <div class="card-title"><span>Chiffre d'affaires par ville (MAD)</span><span class="pill pill-blue">RDD &amp; SQL identiques</span></div>
+              <div id="city-bars"></div>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>Table Gold Delta Lake (Tumbling 17:20–17:30)</span><span class="pill pill-green">_delta_log v1</span></div>
+              <table>
+                <thead><tr><th>Ville</th><th>Cmd</th><th>Livrées</th><th>CA Fenêtre</th></tr></thead>
+                <tbody id="gold-rows-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: RESTAURANTS & FLUX -->
+        <section id="tab-restaurants" class="tab-panel">
+          <div class="page-head"><div><h1>Restaurants (200) &amp; Simulation d'Afflux</h1><p>Exploration Silver + injection temps réel vers Kafka / Bronze</p></div></div>
+          <div class="grid-eq">
+            <div class="card">
+              <div class="card-title"><span>Catalogue filtrable</span></div>
+              <div style="display:flex; gap:8px; margin-bottom:10px;">
+                <input id="rest-search" type="text" placeholder="Rechercher ID (R-145) ou nom..." oninput="loadRestaurants()" style="flex:1; padding:7px 10px; border:1px solid #cbd5e1; border-radius:7px;">
+                <select id="rest-cat" onchange="loadRestaurants()" style="padding:7px 10px; border:1px solid #cbd5e1; border-radius:7px;"><option value="ALL">Toutes catégories</option></select>
+              </div>
+              <div style="max-height:430px; overflow:auto;">
+                <table><thead><tr><th>ID</th><th>Nom</th><th>Ville</th><th>Catégorie</th><th>Tot</th><th>Livrées</th><th>CA</th><th>Charge</th></tr></thead><tbody id="restaurants-body"></tbody></table>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>Injecter une commande ou un afflux (Surge)</span></div>
+              <div class="field"><label>Ville cible</label><select id="sim-city"><option>Casablanca</option><option>Rabat</option><option>Marrakech</option><option>Fès</option><option>Tanger</option><option>Agadir</option></select></div>
+              <div class="field"><label>Volume d'événements</label><input id="sim-count" type="number" min="1" max="500" value="50"></div>
+              <div class="field"><label>Distribution</label><select id="sim-status"><option value="MIXED">Mixte réaliste</option><option value="DELIVERED">100 % DELIVERED</option><option value="CANCELLED">100 % CANCELLED</option></select></div>
+              <div style="display:flex; gap:8px; margin-bottom:10px;">
+                <button class="btn btn-accent" onclick="runSimulation(1)">+ 1 Commande</button>
+                <button class="btn btn-danger" onclick="runSimulation()">⚡ Lancer l'afflux</button>
+              </div>
+              <div id="sim-result" style="margin-bottom:12px;"></div>
+              <div class="card-title" style="font-size:13px;"><span>Derniers événements injectés</span></div>
+              <table><thead><tr><th>Order ID</th><th>Rest.</th><th>Ville</th><th>Statut</th><th>Montant</th></tr></thead><tbody id="live-orders-body"></tbody></table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: RESEAU RBAC -->
+        <section id="tab-network" class="tab-panel">
+          <div class="page-head">
+            <div><h1>Réseau RBAC Multi-Tenant (GraphFrames vs GraphX)</h1><p>93 sommets · 234 arêtes · 200 motifs · 0 divergence de degré entre PySpark et Scala</p></div>
+            <div style="display:flex; gap:7px;">
+              <button class="btn btn-accent btn-sm" onclick="loadGraph('T-ATLAS')">T-ATLAS</button>
+              <button class="btn btn-outline btn-sm" onclick="loadGraph('T-MEDINA')">T-MEDINA</button>
+              <button class="btn btn-outline btn-sm" onclick="loadGraph('T-OCEAN')">T-OCEAN</button>
+            </div>
+          </div>
+          <div class="atlas-grid">
+            <div class="card">
+              <div class="card-title"><span id="graph-title">Topologie RBAC</span><span class="pill pill-red" id="graph-badge">32 sommets</span></div>
+              <div class="svg-box"><svg id="rbac-svg" viewBox="0 0 700 400" style="width:100%; height:390px; display:block;"></svg></div>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>Degrés &amp; Centralité vérifiés (0 écart)</span><span class="pill pill-green">Scala 19,28 s</span></div>
+              <table><thead><tr><th>Sommet</th><th>Type</th><th>Sensibilité</th><th>In</th><th>Out</th><th>Degré</th></tr></thead><tbody id="graph-deg-body"></tbody></table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: REMEDIATION -->
+        <section id="tab-remediation" class="tab-panel">
+          <div class="page-head"><div><h1>Remédiation &amp; Isolation Multi-Tenant</h1><p>Anomalies détectées par GraphFrames/GraphX — aucune coupure automatique sans validation humaine</p></div></div>
+          <div id="alerts-list"></div>
+        </section>
+
+        <!-- TAB 5: SCENARIOS -->
+        <section id="tab-scenarios" class="tab-panel">
+          <div class="page-head"><div><h1>Scénarios techniques validés sur le cluster</h1><p>Preuves expérimentales des mécanismes Spark SQL, Watermark, Delta Lake et Isolation</p></div></div>
+          <div class="grid-eq">
+            <div class="card">
+              <div class="card-title"><span>1. Retard de 15 min &amp; Watermark (10 min)</span><span class="pill pill-orange">Partie 4</span></div>
+              <p id="scen-watermark-text" style="line-height:1.55; color:#334155;"></p>
+              <p style="font-size:12px; color:var(--muted);">Événement test : <code>ORD-LATE-15MIN</code> à <code>11:45:00</code> face à un watermark à <code>11:50:00</code> → rejeté proprement.</p>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>2. UDF Python vs Expressions natives Catalyst</span><span class="pill pill-green">Partie 3</span></div>
+              <p style="line-height:1.55; color:#334155;">Classification <code>distance_band</code> (court / moyen / long) sur 50 000 lignes : <strong>0,642 s</strong> en <code>F.when().otherwise()</code> contre <strong>3,604 s</strong> en UDF Python (<strong>x5,62</strong> sur run complet, <strong>x8,09</strong> en notebook).</p>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>3. Dédoublonnage &amp; Reprise Exactly-Once</span><span class="pill pill-blue">Partie 5</span></div>
+              <p style="line-height:1.55; color:#334155;">Sur 1 200 messages Kafka, <code>dropDuplicates(["order_id","status"])</code> conserve <strong>1 172 événements uniques</strong>. Après arrêt, le redémarrage reprend aux offsets Spark WAL (<code>1 200 → 1 400</code>) sans doublon dans Delta Lake.</p>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>4. Isolation Cross-Tenant (GraphFrames &amp; GraphX)</span><span class="pill pill-red">Partie 6</span></div>
+              <p style="line-height:1.55; color:#334155;">Détection de <strong>4 anomalies</strong> dont la fuite <code>T-ATLAS:U-007 → T-MEDINA:RES-BILLING</code>. GraphX Scala s'exécute en <strong>19,281 s</strong> (~2x plus vite que GraphFrames PySpark <code>39,241 s</code>) avec 0 divergence de degré.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: SUPERVISION -->
+        <section id="tab-supervision" class="tab-panel">
+          <div class="page-head"><div><h1>Supervision Pipeline &amp; Journal d'Audit</h1><p>État des services Docker, couches Médaillon, historique Delta Lake et décisions</p></div></div>
+          <div class="grid-eq">
+            <div class="card">
+              <div class="card-title"><span>Couches Data Lake</span></div>
+              <table><thead><tr><th>Couche</th><th>Chemin</th><th>Fichiers</th><th>État</th></tr></thead><tbody id="layers-body"></tbody></table>
+              <h3 style="font-size:13px; margin:14px 0 6px;">DESCRIBE HISTORY — Delta Lake Gold</h3>
+              <table><thead><tr><th>Ver</th><th>Horodatage</th><th>Opération</th><th>Métriques</th></tr></thead><tbody id="delta-hist-body"></tbody></table>
+            </div>
+            <div class="card">
+              <div class="card-title"><span>Services Cluster &amp; Journal d'Audit</span></div>
+              <div id="services-list" style="margin-bottom:12px;"></div>
+              <table><thead><tr><th>Horodatage</th><th>Type</th><th>Acteur</th><th>Détail</th></tr></thead><tbody id="audit-logs-body"></tbody></table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

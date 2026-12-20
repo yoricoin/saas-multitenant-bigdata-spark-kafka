@@ -1,0 +1,312 @@
+{
+  "engine": "GraphFrames (PySpark 3.5.1 / graphframes 0.8.3-spark3.5-s_2.12)",
+  "execution_time_sec": 39.241,
+  "thresholds": {
+    "max_roles_per_user": 3,
+    "max_roles_per_high_resource": 3,
+    "cross_tenant_allowed": 0
+  },
+  "vertices_by_tenant": [
+    {
+      "tenant_id": "T-ATLAS",
+      "type": "resource",
+      "count": 6
+    },
+    {
+      "tenant_id": "T-ATLAS",
+      "type": "role",
+      "count": 5
+    },
+    {
+      "tenant_id": "T-ATLAS",
+      "type": "user",
+      "count": 20
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "type": "resource",
+      "count": 6
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "type": "role",
+      "count": 5
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "type": "user",
+      "count": 20
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "type": "resource",
+      "count": 6
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "type": "role",
+      "count": 5
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "type": "user",
+      "count": 20
+    }
+  ],
+  "edges_by_tenant": [
+    {
+      "tenant_id": "T-ATLAS",
+      "rel": "ACCESSED",
+      "count": 37
+    },
+    {
+      "tenant_id": "T-ATLAS",
+      "rel": "CAN_ACCESS",
+      "count": 14
+    },
+    {
+      "tenant_id": "T-ATLAS",
+      "rel": "HAS_ROLE",
+      "count": 28
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "rel": "ACCESSED",
+      "count": 37
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "rel": "CAN_ACCESS",
+      "count": 17
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "rel": "HAS_ROLE",
+      "count": 27
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "rel": "ACCESSED",
+      "count": 35
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "rel": "CAN_ACCESS",
+      "count": 14
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "rel": "HAS_ROLE",
+      "count": 25
+    }
+  ],
+  "cross_tenant_violations": [
+    {
+      "src": "T-ATLAS:U-007",
+      "dst": "T-MEDINA:RES-BILLING",
+      "rel": "ACCESSED",
+      "src_tenant": "T-ATLAS",
+      "dst_tenant": "T-MEDINA"
+    }
+  ],
+  "total_motifs_user_role_resource": 200,
+  "top_degrees": [
+    {
+      "id": "T-OCEAN:RES-DASHBOARD",
+      "vertex_id": 68,
+      "tenant_id": "T-OCEAN",
+      "type": "resource",
+      "label": "Dashboard_KPI",
+      "sensitivity": "low",
+      "inDegree": 19,
+      "outDegree": 0,
+      "degree": 19
+    },
+    {
+      "id": "T-MEDINA:RES-DASHBOARD",
+      "vertex_id": 37,
+      "tenant_id": "T-MEDINA",
+      "type": "resource",
+      "label": "Dashboard_KPI",
+      "sensitivity": "low",
+      "inDegree": 16,
+      "outDegree": 0,
+      "degree": 16
+    },
+    {
+      "id": "T-ATLAS:RES-DASHBOARD",
+      "vertex_id": 6,
+      "tenant_id": "T-ATLAS",
+      "type": "resource",
+      "label": "Dashboard_KPI",
+      "sensitivity": "low",
+      "inDegree": 13,
+      "outDegree": 0,
+      "degree": 13
+    },
+    {
+      "id": "T-ATLAS:RES-ORDERS",
+      "vertex_id": 7,
+      "tenant_id": "T-ATLAS",
+      "type": "resource",
+      "label": "Orders_API",
+      "sensitivity": "medium",
+      "inDegree": 12,
+      "outDegree": 0,
+      "degree": 12
+    },
+    {
+      "id": "T-MEDINA:RES-ORDERS",
+      "vertex_id": 38,
+      "tenant_id": "T-MEDINA",
+      "type": "resource",
+      "label": "Orders_API",
+      "sensitivity": "medium",
+      "inDegree": 12,
+      "outDegree": 0,
+      "degree": 12
+    },
+    {
+      "id": "T-MEDINA:RES-EXPORTS",
+      "vertex_id": 41,
+      "tenant_id": "T-MEDINA",
+      "type": "resource",
+      "label": "Bulk_Exports",
+      "sensitivity": "high",
+      "inDegree": 11,
+      "outDegree": 0,
+      "degree": 11
+    },
+    {
+      "id": "T-MEDINA:R-ANALYST",
+      "vertex_id": 33,
+      "tenant_id": "T-MEDINA",
+      "type": "role",
+      "label": "Analyst",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 3,
+      "degree": 10
+    },
+    {
+      "id": "T-MEDINA:R-FINANCE",
+      "vertex_id": 35,
+      "tenant_id": "T-MEDINA",
+      "type": "role",
+      "label": "Finance",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 3,
+      "degree": 10
+    },
+    {
+      "id": "T-OCEAN:R-ANALYST",
+      "vertex_id": 64,
+      "tenant_id": "T-OCEAN",
+      "type": "role",
+      "label": "Analyst",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 3,
+      "degree": 10
+    },
+    {
+      "id": "T-ATLAS:R-ANALYST",
+      "vertex_id": 2,
+      "tenant_id": "T-ATLAS",
+      "type": "role",
+      "label": "Analyst",
+      "sensitivity": "standard",
+      "inDegree": 6,
+      "outDegree": 3,
+      "degree": 9
+    },
+    {
+      "id": "T-ATLAS:R-DISPATCHER",
+      "vertex_id": 3,
+      "tenant_id": "T-ATLAS",
+      "type": "role",
+      "label": "Dispatcher",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 2,
+      "degree": 9
+    },
+    {
+      "id": "T-ATLAS:R-FINANCE",
+      "vertex_id": 4,
+      "tenant_id": "T-ATLAS",
+      "type": "role",
+      "label": "Finance",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 2,
+      "degree": 9
+    },
+    {
+      "id": "T-ATLAS:RES-BILLING",
+      "vertex_id": 9,
+      "tenant_id": "T-ATLAS",
+      "type": "resource",
+      "label": "Billing_Ledger",
+      "sensitivity": "high",
+      "inDegree": 9,
+      "outDegree": 0,
+      "degree": 9
+    },
+    {
+      "id": "T-MEDINA:R-VIEWER",
+      "vertex_id": 32,
+      "tenant_id": "T-MEDINA",
+      "type": "role",
+      "label": "Viewer",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 2,
+      "degree": 9
+    },
+    {
+      "id": "T-OCEAN:R-FINANCE",
+      "vertex_id": 66,
+      "tenant_id": "T-OCEAN",
+      "type": "role",
+      "label": "Finance",
+      "sensitivity": "standard",
+      "inDegree": 7,
+      "outDegree": 2,
+      "degree": 9
+    }
+  ],
+  "anomalies": [
+    {
+      "tenant_id": "T-ATLAS",
+      "entity_id": "T-ATLAS:U-001",
+      "metric_value": 5,
+      "anomaly_type": "EXCESSIVE_ROLES_USER",
+      "reason": "Utilisateur cumulant 5 rôles (> seuil 3)"
+    },
+    {
+      "tenant_id": "T-OCEAN",
+      "entity_id": "T-OCEAN:U-002",
+      "metric_value": 4,
+      "anomaly_type": "EXCESSIVE_ROLES_USER",
+      "reason": "Utilisateur cumulant 4 rôles (> seuil 3)"
+    },
+    {
+      "tenant_id": "T-MEDINA",
+      "entity_id": "T-MEDINA:RES-EXPORTS",
+      "metric_value": 5,
+      "anomaly_type": "OVER_EXPOSED_RESOURCE",
+      "reason": "Ressource sensible accessible par 5 rôles (> seuil 3)"
+    },
+    {
+      "tenant_id": "T-ATLAS",
+      "entity_id": "T-ATLAS:U-007",
+      "metric_value": 1,
+      "anomaly_type": "CROSS_TENANT_VIOLATION",
+      "reason": "Lien inter-tenant non autorisé vers T-MEDINA:RES-BILLING (T-MEDINA)"
+    }
+  ],
+  "subgraph_image": "results\\part6_subgraph_T_ATLAS.png",
+  "gold_parquet_path": "lake\\gold\\graph_analysis"
+}
